@@ -125,7 +125,7 @@
     "terminal-link": "^5.0.0",
     "turndown": "^7.2.2",
     "typescript": "^5.9.3",
-    "undici": "6.13.0",
+    "undici": "6.24.0",
     "vitest": "^4.0.18",
     "wrap-ansi": "^9.0.0",
     "ws": "^8.19.0",
